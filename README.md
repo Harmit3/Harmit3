@@ -7,7 +7,7 @@
 
 ## Open-source contributions
 
-### [Ordewell](https://github.com/ordewell/ordewell) -> Contributor
+### [Ordewell](https://github.com/ordewell/ordewell)  ( Contributor )
 
 - Added regression tests for wall-clock time helpers  [PR #269](https://github.com/ordewell/ordewell/pull/269) (merged).
 - Improved CLI usability by suggesting close matches for unknown commands  [PR #271](https://github.com/ordewell/ordewell/pull/271) (merged).
