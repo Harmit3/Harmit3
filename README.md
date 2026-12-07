@@ -20,3 +20,7 @@
 ### [MisakaNet](https://github.com/Ikalus1988/MisakaNet)  ( Contributor )
 
 - Co-authored Android accessibility troubleshooting documentation distinguishing service disconnection, channel contention and the optional shell path. The contribution from [PR #6134](https://github.com/Ikalus1988/MisakaNet/pull/6134) landed on upstream `main` through maintainer [PR #6373](https://github.com/Ikalus1988/MisakaNet/pull/6373) in [commit `da8b3fc`](https://github.com/Ikalus1988/MisakaNet/commit/da8b3fc9add67e43f0dc241be41d761c5ba1d857) on December 6, 2026, with explicit co-author credit (not a direct merge of the original PR).
+
+### [Cal.com Companion](https://github.com/calcom/companion)  ( Contributor )
+
+- Updated cross-spawn, minimatch and ws dependencies to address security advisories in [PR #242](https://github.com/calcom/companion/pull/242) (merged December 7, 2026).
